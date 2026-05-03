@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.rbc-today {
+  @apply bg-blue-800 !important;
+}
+
+.rbc-custom-selected {
+  @apply bg-blue-200 !important;
+}
+
+.rbc-event {
+    @apply p-1 rounded-md text-sm truncate;
+    max-width: 100%;
+    margin-bottom: 2px;
+    box-sizing: border-box;
+}
